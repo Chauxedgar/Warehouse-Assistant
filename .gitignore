@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.xlsx
+.historial_movimientos.json
+.env
+*.log
+carpeta_de_prueba/
